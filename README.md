@@ -146,6 +146,7 @@
 - [OPNsense](https://opnsense.org) - An open source, easy-to-use and easy-to-build FreeBSD based firewall and routing platform.
 - [Artica](https://github.com/dtouzeau/artica-suricata) - Suricata IDS integration for the [Artica](https://artica.systems) gateway appliance.
 - [Shovel](https://github.com/FCSC-FR/shovel) - Web interface to explore Suricata EVE outputs, with a primary focus on network analysis in CTF competitions.
+- [NIDS in a Box](https://github.com/matijazezelj/nib) - Docker Compose stack combining Suricata with CrowdSec-driven firewall blocking, Vector/VictoriaLogs log storage and Grafana dashboards.
 
 
 ## Training
