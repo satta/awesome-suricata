@@ -95,6 +95,7 @@
 - [Suricata Analytics](https://github.com/StamusNetworks/suricata-analytics) - Various resources that are useful when interacting with Suricata data.
 - [Malcolm](https://github.com/cisagov/Malcolm) - A powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.
 - [Evebox](https://github.com/jasonish/evebox) - Web Based Event Viewer (GUI) for Suricata EVE Events in Elastic Search.
+- [AutoDefender](https://github.com/MRFrazer25/Auto-Defender) - Monitors Suricata EVE logs, explains alerts with a local Ollama model and proposes drop rules for attacking IPs for a person to approve.
 
 
 ## Rule Sets and Lists
