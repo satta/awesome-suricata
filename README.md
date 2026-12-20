@@ -148,6 +148,7 @@
 - [Artica](https://github.com/dtouzeau/artica-suricata) - Suricata IDS integration for the [Artica](https://artica.systems) gateway appliance.
 - [Shovel](https://github.com/FCSC-FR/shovel) - Web interface to explore Suricata EVE outputs, with a primary focus on network analysis in CTF competitions.
 - [NIDS in a Box](https://github.com/matijazezelj/nib) - Docker Compose stack combining Suricata with CrowdSec-driven firewall blocking, Vector/VictoriaLogs log storage and Grafana dashboards.
+- [IA-N Pare-feu](https://github.com/ElectroniSafe/ia-n-pare-feu) - Suricata-based (IPS) firewall for small businesses, with CrowdSec, DNS filtering and a web UI.
 
 
 ## Training
