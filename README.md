@@ -119,6 +119,7 @@
 - [EveBox Rules](https://rules.evebox.org) - Suricata Rule Browser, indexes many free rulesets, including rules from the Suricata Ruleset Index.
 - [Whatoblock Blocklists](https://whatoblock.com/) - Hourly IP blocklists built from honeypot observations, with a Suricata export (account required; a free sample feed is available).
 - [Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections) - Suricata rules for AI agent attack frameworks (ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes), each tested with a replayed flow.
+- [Vetter](https://vetter.sh/setup/suricata/) - Hourly IP blocklists built from attacks on the publisher's infrastructure and decoy sensors, loaded into Suricata as an IP reputation file (free, no account).
 
 
 ## Rule/Security Content Management and Handling
