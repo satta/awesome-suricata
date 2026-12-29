@@ -120,6 +120,7 @@
 - [Whatoblock Blocklists](https://whatoblock.com/) - Hourly IP blocklists built from honeypot observations, with a Suricata export (account required; a free sample feed is available).
 - [Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections) - Suricata rules for AI agent attack frameworks (ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes), each tested with a replayed flow.
 - [Vetter](https://vetter.sh/setup/suricata/) - Hourly IP blocklists built from attacks on the publisher's infrastructure and decoy sensors, loaded into Suricata as an IP reputation file (free, no account).
+- [NetAPI Compromised Domains and IPs](https://netapi.com/compromised-urls/) - Suricata 8 ruleset, rebuilt every hour, with datasets of malware and phishing domains and of IP addresses that attacked honeypot sensors in the last 48 hours (free, no account).
 
 
 ## Rule/Security Content Management and Handling
